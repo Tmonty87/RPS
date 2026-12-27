@@ -18,5 +18,13 @@ function getComputerChoice() {
 
 }
 
-console.log(getComputerChoice()) 
+console.log(getComputerChoice());
 
+function getHumanChoice() {
+        const humanChoice = prompt("Choose Rock, Paper, Scissors!");
+        
+        return humanChoice;
+
+}
+
+console.log(getHumanChoice());
